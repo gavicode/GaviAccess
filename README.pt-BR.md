@@ -1,18 +1,35 @@
-<p align="center">
-  <img src="assets/cover.png" alt="ad-access-audit · Verde Terminal cover" width="100%" />
-</p>
+<p align="center"><img src="assets/gavi/cover-pt.png" alt="GaviAccess" width="100%"></p>
 
-# ad-access-audit
+<h1 align="center">GaviAccess</h1>
+<p align="center"><b>Mostra quem tem acesso demais na rede da empresa (Active Directory).</b></p>
 
-**Português** | [English](README.md)
+<div align="center">
 
-[![CI](https://github.com/gavicode/ad-access-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/ad-access-audit/actions/workflows/ci.yml)
+[![CI](https://github.com/gavicode/GaviAccess/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/GaviAccess/actions/workflows/ci.yml)
 ![PowerShell 5.1 | 7+](https://img.shields.io/badge/PowerShell-5.1%20%7C%207%2B-blue)
 ![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green)
+![Relatório de exemplo](docs/screenshot.png)
+
+</div>
+
+<p align="center"><a href="README.md">English</a> · <b>Português</b></p>
+
+## ▶ Veja funcionando
+
+<a href="https://gavicode.github.io/assets/video/ad.mp4"><img src="assets/gavi/demo.gif" alt="GaviAccess demo" width="100%"></a>
+
+<sub>Clique para ver o vídeo completo · dados 100% fictícios</sub>
+
+## Em 30 segundos
+
+| | |
+|---|---|
+| **A dor** | Contas esquecidas e grupos de administrador crescem sem ninguém ver. |
+| **O que faz** | Script que audita contas obsoletas e grupos privilegiados. |
+| **O resultado** | Relatório claro do que precisa ser revisto. |
+| **Para quem é** | TI e auditoria que revisam acessos periodicamente. |
 
 Auditoria de acessos do Active Directory, somente leitura. Um comando gera um relatório HTML único (mais CSV e JSON) com contas paradas, senhas que nunca expiram, gente esquecida em grupo de administrador, contas desativadas que ainda têm privilégio e contas de terceiros que podem entrar a qualquer hora, tudo em ordem de gravidade.
-
-![Relatório de exemplo](docs/screenshot.png)
 
 ## O problema
 
@@ -42,8 +59,8 @@ Cada achado vem com uma explicação simples do risco e uma recomendação concr
 Requisitos: Windows PowerShell 5.1 ou PowerShell 7+. Para consultar o domínio ao vivo, o módulo ActiveDirectory (RSAT) e qualquer usuário do domínio; não precisa de permissão de administrador para ler esses atributos. O modo offline não precisa de mais nada.
 
 ```powershell
-git clone https://github.com/gavicode/ad-access-audit.git
-cd ad-access-audit
+git clone https://github.com/gavicode/GaviAccess.git
+cd GaviAccess
 Import-Module ./AdAccessAudit/AdAccessAudit.psd1
 ```
 

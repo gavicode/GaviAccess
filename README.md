@@ -1,18 +1,35 @@
-<p align="center">
-  <img src="assets/cover.png" alt="ad-access-audit · Verde Terminal cover" width="100%" />
-</p>
+<p align="center"><img src="assets/gavi/cover-en.png" alt="GaviAccess" width="100%"></p>
 
-# ad-access-audit
+<h1 align="center">GaviAccess</h1>
+<p align="center"><b>Shows who has too much access on the company network (Active Directory).</b></p>
 
-[Português](README.pt-BR.md) | **English**
+<div align="center">
 
-[![CI](https://github.com/gavicode/ad-access-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/ad-access-audit/actions/workflows/ci.yml)
+[![CI](https://github.com/gavicode/GaviAccess/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/GaviAccess/actions/workflows/ci.yml)
 ![PowerShell 5.1 | 7+](https://img.shields.io/badge/PowerShell-5.1%20%7C%207%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+![Sample report](docs/screenshot.png)
+
+</div>
+
+<p align="center"><b>English</b> · <a href="README.pt-BR.md">Português</a></p>
+
+## ▶ See it working
+
+<a href="https://gavicode.github.io/assets/video/ad.mp4"><img src="assets/gavi/demo.gif" alt="GaviAccess demo" width="100%"></a>
+
+<sub>Click to watch the full video · 100% fictional data</sub>
+
+## In 30 seconds
+
+| | |
+|---|---|
+| **The problem** | Forgotten accounts and admin groups grow unseen. |
+| **What it does** | Script that audits stale accounts and privileged groups. |
+| **The result** | A clear report of what needs review. |
+| **Who it's for** | IT and audit teams that review access regularly. |
 
 Read-only Active Directory access audit. One command produces a single HTML report (plus CSV and JSON) with stale accounts, passwords that never expire, forgotten members of admin groups, disabled accounts that still hold privileges and third-party accounts that can log on at any hour, all sorted by severity.
-
-![Sample report](docs/screenshot.png)
 
 ## The problem
 
@@ -42,8 +59,8 @@ Every finding comes with a plain explanation of the risk and a concrete recommen
 Requirements: Windows PowerShell 5.1 or PowerShell 7+. For live mode, the ActiveDirectory module (RSAT) and any domain user account; no admin rights are needed to read these attributes. Offline mode needs nothing else.
 
 ```powershell
-git clone https://github.com/gavicode/ad-access-audit.git
-cd ad-access-audit
+git clone https://github.com/gavicode/GaviAccess.git
+cd GaviAccess
 Import-Module ./AdAccessAudit/AdAccessAudit.psd1
 ```
 
